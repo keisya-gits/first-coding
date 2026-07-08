@@ -160,7 +160,7 @@ Build a self-contained interactive mascot using vanilla HTML, CSS, and JavaScrip
     - Verify `IMAGE_SRC` constant is at the very top with a comment: `// ← replace to swap your mascot image`
     - _Requirements: 9.1, 9.2_
 
-- [-] 11. Final checkpoint — Full feature validation
+- [ ] 11. Final checkpoint — Full feature validation
   - Ensure all tests pass, ask the user if questions arise.
   - Verify mascot stays within viewport when browser window is resized to narrow widths
   - Verify speech bubble appears above mascot with correct styling for both "Hi!" and "Bye!"
